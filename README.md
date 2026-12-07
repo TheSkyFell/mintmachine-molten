@@ -9,6 +9,8 @@ Metallurgy melting, bulk melting and casting recipes.
 - **They behave like Metallurgy's molten metals:** whatever falls in slows down, catches fire and takes Metallurgy's
   molten-metal damage; dropped items burn (fire-proof ones float); boats catch fire; fires are never put out; source
   blocks pop like lava and can set flammable blocks nearby alight (with the `doFireTick` rule on).
+- **Water hardens them, as it does Metallurgy's:** a source block that touches water becomes a Block of Slag, and
+  flowing metal becomes cobblestone.
 - **Recipes only load with their mod.** Every recipe needs Metallurgy and the item it melts or makes, so the mod works
   in any pack that has Metallurgy; metals whose mods are missing just have a fluid and a bucket.
 - One grey molten texture (Metallurgy's molten steel, turned grey) is tinted per metal, in the world, in tanks and on

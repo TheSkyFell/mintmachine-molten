@@ -4,19 +4,25 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.dispenser.BlockSource;
 import net.minecraft.core.dispenser.DefaultDispenseItemBehavior;
 import net.minecraft.core.dispenser.DispenseItemBehavior;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.DispenserBlock;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.Fluid;
+import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
@@ -24,6 +30,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
+import net.neoforged.neoforge.fluids.FluidInteractionRegistry;
 import net.neoforged.neoforge.fluids.FluidType;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -120,8 +127,31 @@ public final class MoltenMetals {
         return new Entry(metal, type, source, flowing, block, bucket);
     }
 
+    /** Metallurgy's Block of Slag, looked up by name so this mod has no compile-time link to Metallurgy. */
+    static final ResourceLocation SLAG_BLOCK = ResourceLocation.fromNamespaceAndPath("createmetallurgy", "slag_block");
+
     private static void commonSetup(FMLCommonSetupEvent event) {
-        event.enqueueWork(() -> ENTRIES.values().forEach(e -> DispenserBlock.registerBehavior(e.bucket().get(), BUCKET_DISPENSE)));
+        event.enqueueWork(() -> {
+            ENTRIES.values().forEach(e -> DispenserBlock.registerBehavior(e.bucket().get(), BUCKET_DISPENSE));
+            registerWaterInteractions();
+        });
+    }
+
+    /**
+     * Molten metal touching water hardens the way Metallurgy's own molten metals do:
+     * a source block becomes a Block of Slag and flowing metal becomes cobblestone.
+     * Only sources give slag, so a flowing stream next to water can't be farmed for it.
+     */
+    private static void registerWaterInteractions() {
+        BlockState slag = BuiltInRegistries.BLOCK.getOptional(SLAG_BLOCK)
+                .map(Block::defaultBlockState)
+                .orElse(Blocks.OBSIDIAN.defaultBlockState());
+        BlockState cobble = Blocks.COBBLESTONE.defaultBlockState();
+        FluidType water = Fluids.WATER.getFluidType();
+        for (Entry e : ENTRIES.values()) {
+            FluidInteractionRegistry.addInteraction(e.type().get(),
+                    new FluidInteractionRegistry.InteractionInformation(water, fluid -> fluid.isSource() ? slag : cobble));
+        }
     }
 
     /** Dispensers pour these buckets out, as they do lava buckets. */
