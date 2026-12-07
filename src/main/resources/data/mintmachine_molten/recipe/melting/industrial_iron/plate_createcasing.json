@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "createcasing:industrial_iron_sheet"
+    }
+  ],
+  "type": "createmetallurgy:melting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "createcasing:industrial_iron_sheet"
+    }
+  ],
+  "processing_time": 40,
+  "results": [
+    {
+      "amount": 90,
+      "id": "mintmachine_molten:molten_industrial_iron"
+    }
+  ]
+}

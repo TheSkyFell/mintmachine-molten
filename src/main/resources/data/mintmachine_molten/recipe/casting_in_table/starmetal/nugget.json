@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "create_astral:starmetal_nugget"
+    }
+  ],
+  "type": "createmetallurgy:casting_in_table",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 10,
+      "fluid": "mintmachine_molten:molten_starmetal"
+    },
+    {
+      "item": "createmetallurgy:graphite_nugget_mold"
+    }
+  ],
+  "processing_time": 6,
+  "result": {
+    "item": {
+      "count": 1,
+      "id": "create_astral:starmetal_nugget"
+    }
+  }
+}

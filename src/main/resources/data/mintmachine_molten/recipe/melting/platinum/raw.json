@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "createpropulsion:raw_platinum"
+    }
+  ],
+  "type": "createmetallurgy:melting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "createpropulsion:raw_platinum"
+    }
+  ],
+  "processing_time": 40,
+  "results": [
+    {
+      "amount": 90,
+      "id": "mintmachine_molten:molten_platinum"
+    },
+    {
+      "amount": 45,
+      "id": "createmetallurgy:molten_slag"
+    }
+  ]
+}

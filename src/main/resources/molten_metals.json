@@ -1,0 +1,1118 @@
+{
+  "_comment": "The molten metals this mod registers and the Create: Metallurgy recipes tools/generate.py writes for them. temperature: melting point in C (a tier for game metals); 3000+ melts superheated. melt: items that melt (ingot/plate 90 mB, nugget 10, block 810, raw/crushed 90 + 45 slag, raw block 810 + 405 slag). cast: what the casting table / basin makes.",
+  "metals": [
+    {
+      "id": "cast_iron",
+      "name": "Molten Cast Iron",
+      "group": "tech",
+      "mod": "tfmg",
+      "temperature": 1200,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#6d6d78",
+      "melt": {
+        "ingot": [
+          "tfmg:cast_iron_ingot"
+        ],
+        "nugget": [
+          "tfmg:cast_iron_nugget"
+        ],
+        "plate": [
+          "tfmg:cast_iron_sheet"
+        ],
+        "block": [
+          "tfmg:cast_iron_block"
+        ]
+      },
+      "cast": {
+        "ingot": "tfmg:cast_iron_ingot",
+        "nugget": "tfmg:cast_iron_nugget",
+        "plate": "tfmg:cast_iron_sheet",
+        "block": "tfmg:cast_iron_block"
+      }
+    },
+    {
+      "id": "industrial_iron",
+      "name": "Molten Industrial Iron",
+      "group": "tech",
+      "mod": "createdeco",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#8d8282",
+      "melt": {
+        "ingot": [
+          "createdeco:industrial_iron_ingot"
+        ],
+        "nugget": [
+          "createdeco:industrial_iron_nugget"
+        ],
+        "plate": [
+          "createdeco:industrial_iron_sheet",
+          "createcasing:industrial_iron_sheet"
+        ],
+        "block": [
+          "create:industrial_iron_block"
+        ]
+      },
+      "cast": {
+        "ingot": "createdeco:industrial_iron_ingot",
+        "nugget": "createdeco:industrial_iron_nugget",
+        "plate": "createdeco:industrial_iron_sheet",
+        "block": "create:industrial_iron_block"
+      }
+    },
+    {
+      "id": "titanium",
+      "name": "Molten Titanium",
+      "group": "tech",
+      "mod": "northstar",
+      "temperature": 1668,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#9d9d9d",
+      "melt": {
+        "ingot": [
+          "northstar:titanium_ingot"
+        ],
+        "nugget": [
+          "northstar:titanium_nugget"
+        ],
+        "plate": [
+          "northstar:titanium_sheet"
+        ],
+        "block": [
+          "northstar:titanium_block"
+        ],
+        "raw": [
+          "northstar:raw_titanium_ore"
+        ]
+      },
+      "cast": {
+        "ingot": "northstar:titanium_ingot",
+        "nugget": "northstar:titanium_nugget",
+        "plate": "northstar:titanium_sheet",
+        "block": "northstar:titanium_block"
+      }
+    },
+    {
+      "id": "martian_steel",
+      "name": "Molten Martian Steel",
+      "group": "tech",
+      "mod": "northstar",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#aec3b4",
+      "melt": {
+        "ingot": [
+          "northstar:martian_steel_ingot"
+        ],
+        "plate": [
+          "northstar:martian_steel_sheet"
+        ],
+        "block": [
+          "northstar:martian_steel_block"
+        ]
+      },
+      "cast": {
+        "ingot": "northstar:martian_steel_ingot",
+        "plate": "northstar:martian_steel_sheet",
+        "block": "northstar:martian_steel_block"
+      }
+    },
+    {
+      "id": "platinum",
+      "name": "Molten Platinum",
+      "group": "tech",
+      "mod": "createpropulsion",
+      "temperature": 1768,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#c4deea",
+      "melt": {
+        "ingot": [
+          "createpropulsion:platinum_ingot"
+        ],
+        "nugget": [
+          "createpropulsion:platinum_nugget"
+        ],
+        "plate": [
+          "createpropulsion:platinum_sheet"
+        ],
+        "block": [
+          "createpropulsion:platinum_block"
+        ],
+        "raw": [
+          "createpropulsion:raw_platinum"
+        ],
+        "raw_block": [
+          "createpropulsion:raw_platinum_block"
+        ],
+        "crushed": [
+          "create:crushed_raw_platinum",
+          "createpropulsion:crushed_raw_platinum"
+        ]
+      },
+      "cast": {
+        "ingot": "createpropulsion:platinum_ingot",
+        "nugget": "createpropulsion:platinum_nugget",
+        "plate": "createpropulsion:platinum_sheet",
+        "block": "createpropulsion:platinum_block"
+      }
+    },
+    {
+      "id": "shadow_steel",
+      "name": "Molten Shadow Steel",
+      "group": "tech",
+      "mod": "create",
+      "temperature": 3000,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#786d9b",
+      "melt": {
+        "ingot": [
+          "create:shadow_steel"
+        ],
+        "plate": [
+          "createcasing:shadow_steel_sheet"
+        ]
+      },
+      "cast": {
+        "ingot": "create:shadow_steel",
+        "plate": "createcasing:shadow_steel_sheet"
+      }
+    },
+    {
+      "id": "refined_radiance",
+      "name": "Molten Refined Radiance",
+      "group": "tech",
+      "mod": "create",
+      "temperature": 3000,
+      "heat": "superheated",
+      "light": 15,
+      "tint": "#fffff9",
+      "melt": {
+        "ingot": [
+          "create:refined_radiance"
+        ],
+        "plate": [
+          "createcasing:refined_radiance_sheet"
+        ]
+      },
+      "cast": {
+        "ingot": "create:refined_radiance",
+        "plate": "createcasing:refined_radiance_sheet"
+      }
+    },
+    {
+      "id": "chorium",
+      "name": "Molten Chorium",
+      "group": "tech",
+      "mod": "createcasing",
+      "temperature": 1500,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#fdaffd",
+      "melt": {
+        "ingot": [
+          "createcasing:chorium_ingot"
+        ],
+        "plate": [
+          "createcasing:chorium_sheet"
+        ]
+      },
+      "cast": {
+        "ingot": "createcasing:chorium_ingot",
+        "plate": "createcasing:chorium_sheet"
+      }
+    },
+    {
+      "id": "magnetic_alloy",
+      "name": "Molten Magnetic Alloy",
+      "group": "tech",
+      "mod": "tfmg",
+      "temperature": 1450,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#767f8d",
+      "melt": {
+        "ingot": [
+          "tfmg:magnetic_alloy_ingot"
+        ],
+        "plate": [
+          "tfmg:magnetic_alloy_sheet"
+        ]
+      },
+      "cast": {
+        "ingot": "tfmg:magnetic_alloy_ingot",
+        "plate": "tfmg:magnetic_alloy_sheet"
+      }
+    },
+    {
+      "id": "klaxium",
+      "name": "Molten Klaxium",
+      "group": "tech",
+      "mod": "let_it_walk",
+      "temperature": 1200,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#d2dae0",
+      "melt": {
+        "ingot": [
+          "let_it_walk:klaxium_ingot"
+        ],
+        "nugget": [
+          "let_it_walk:klaxium_nugget"
+        ],
+        "plate": [
+          "let_it_walk:klaxium_sheet"
+        ]
+      },
+      "cast": {
+        "ingot": "let_it_walk:klaxium_ingot",
+        "nugget": "let_it_walk:klaxium_nugget",
+        "plate": "let_it_walk:klaxium_sheet"
+      }
+    },
+    {
+      "id": "manasteel",
+      "name": "Molten Manasteel",
+      "group": "magic",
+      "mod": "botania",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#99deff",
+      "melt": {
+        "ingot": [
+          "botania:manasteel_ingot"
+        ],
+        "nugget": [
+          "botania:manasteel_nugget"
+        ],
+        "block": [
+          "botania:manasteel_block"
+        ]
+      },
+      "cast": {
+        "ingot": "botania:manasteel_ingot",
+        "nugget": "botania:manasteel_nugget",
+        "block": "botania:manasteel_block"
+      }
+    },
+    {
+      "id": "elementium",
+      "name": "Molten Elementium",
+      "group": "magic",
+      "mod": "botania",
+      "temperature": 1600,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#ffb1cb",
+      "melt": {
+        "ingot": [
+          "botania:elementium_ingot"
+        ],
+        "nugget": [
+          "botania:elementium_nugget"
+        ],
+        "block": [
+          "botania:elementium_block"
+        ]
+      },
+      "cast": {
+        "ingot": "botania:elementium_ingot",
+        "nugget": "botania:elementium_nugget",
+        "block": "botania:elementium_block"
+      }
+    },
+    {
+      "id": "terrasteel",
+      "name": "Molten Terrasteel",
+      "group": "magic",
+      "mod": "botania",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#aeffa3",
+      "melt": {
+        "ingot": [
+          "botania:terrasteel_ingot"
+        ],
+        "nugget": [
+          "botania:terrasteel_nugget"
+        ],
+        "block": [
+          "botania:terrasteel_block"
+        ]
+      },
+      "cast": {
+        "ingot": "botania:terrasteel_ingot",
+        "nugget": "botania:terrasteel_nugget",
+        "block": "botania:terrasteel_block"
+      }
+    },
+    {
+      "id": "gaia_spirit",
+      "name": "Molten Gaia Spirit",
+      "group": "magic",
+      "mod": "botania",
+      "temperature": 3500,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#ffffff",
+      "melt": {
+        "ingot": [
+          "botania:gaia_ingot"
+        ]
+      },
+      "cast": {
+        "ingot": "botania:gaia_ingot"
+      }
+    },
+    {
+      "id": "starmetal",
+      "name": "Molten Starmetal",
+      "group": "magic",
+      "mod": "astralsorcery",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#2056e2",
+      "melt": {
+        "ingot": [
+          "astralsorcery:starmetal_ingot"
+        ],
+        "nugget": [
+          "create_astral:starmetal_nugget"
+        ],
+        "raw": [
+          "astralsorcery:raw_starmetal"
+        ],
+        "raw_block": [
+          "astralsorcery:raw_starmetal_block"
+        ],
+        "crushed": [
+          "create_astral:crushed_raw_starmetal"
+        ]
+      },
+      "cast": {
+        "ingot": "astralsorcery:starmetal_ingot",
+        "nugget": "create_astral:starmetal_nugget"
+      }
+    },
+    {
+      "id": "deorum",
+      "name": "Molten Deorum",
+      "group": "magic",
+      "mod": "forbidden_arcanus",
+      "temperature": 1100,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#ffc54d",
+      "melt": {
+        "ingot": [
+          "forbidden_arcanus:deorum_ingot"
+        ],
+        "nugget": [
+          "forbidden_arcanus:deorum_nugget"
+        ],
+        "block": [
+          "forbidden_arcanus:deorum_block"
+        ]
+      },
+      "cast": {
+        "ingot": "forbidden_arcanus:deorum_ingot",
+        "nugget": "forbidden_arcanus:deorum_nugget",
+        "block": "forbidden_arcanus:deorum_block"
+      }
+    },
+    {
+      "id": "obsidiansteel",
+      "name": "Molten Obsidiansteel",
+      "group": "magic",
+      "mod": "forbidden_arcanus",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#5d349b",
+      "melt": {
+        "ingot": [
+          "forbidden_arcanus:obsidiansteel_ingot"
+        ],
+        "block": [
+          "forbidden_arcanus:obsidiansteel_block"
+        ]
+      },
+      "cast": {
+        "ingot": "forbidden_arcanus:obsidiansteel_ingot",
+        "block": "forbidden_arcanus:obsidiansteel_block"
+      }
+    },
+    {
+      "id": "thaumium",
+      "name": "Molten Thaumium",
+      "group": "magic",
+      "mod": "thaumaturge",
+      "temperature": 1500,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#8d6cf2",
+      "melt": {
+        "ingot": [
+          "thaumaturge:ingot_thaumium"
+        ],
+        "nugget": [
+          "thaumaturge:nugget_thaumium"
+        ],
+        "plate": [
+          "thaumaturge:plate_thaumium"
+        ],
+        "block": [
+          "thaumaturge:metal_thaumium"
+        ]
+      },
+      "cast": {
+        "ingot": "thaumaturge:ingot_thaumium",
+        "nugget": "thaumaturge:nugget_thaumium",
+        "plate": "thaumaturge:plate_thaumium",
+        "block": "thaumaturge:metal_thaumium"
+      }
+    },
+    {
+      "id": "void_metal",
+      "name": "Molten Void Metal",
+      "group": "magic",
+      "mod": "thaumaturge",
+      "temperature": 3000,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#3e2462",
+      "melt": {
+        "ingot": [
+          "thaumaturge:ingot_void"
+        ],
+        "nugget": [
+          "thaumaturge:nugget_void"
+        ],
+        "plate": [
+          "thaumaturge:plate_void"
+        ],
+        "block": [
+          "thaumaturge:metal_void"
+        ]
+      },
+      "cast": {
+        "ingot": "thaumaturge:ingot_void",
+        "nugget": "thaumaturge:nugget_void",
+        "plate": "thaumaturge:plate_void",
+        "block": "thaumaturge:metal_void"
+      }
+    },
+    {
+      "id": "starshard",
+      "name": "Molten Starshard",
+      "group": "magic",
+      "mod": "stardewaccessories",
+      "temperature": 1200,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#ffc5bc",
+      "melt": {
+        "ingot": [
+          "stardewaccessories:starshard_ingot"
+        ]
+      },
+      "cast": {
+        "ingot": "stardewaccessories:starshard_ingot"
+      }
+    },
+    {
+      "id": "prosperity",
+      "name": "Molten Prosperity",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#e5ffff",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:prosperity_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:prosperity_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:prosperity_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:prosperity_ingot",
+        "nugget": "mysticalagriculture:prosperity_nugget",
+        "block": "mysticalagriculture:prosperity_ingot_block"
+      }
+    },
+    {
+      "id": "inferium",
+      "name": "Molten Inferium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#c6ee00",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:inferium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:inferium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:inferium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:inferium_ingot",
+        "nugget": "mysticalagriculture:inferium_nugget",
+        "block": "mysticalagriculture:inferium_ingot_block"
+      }
+    },
+    {
+      "id": "prudentium",
+      "name": "Molten Prudentium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1600,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#00ec23",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:prudentium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:prudentium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:prudentium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:prudentium_ingot",
+        "nugget": "mysticalagriculture:prudentium_nugget",
+        "block": "mysticalagriculture:prudentium_ingot_block"
+      }
+    },
+    {
+      "id": "tertium",
+      "name": "Molten Tertium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1650,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#ff5500",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:tertium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:tertium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:tertium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:tertium_ingot",
+        "nugget": "mysticalagriculture:tertium_nugget",
+        "block": "mysticalagriculture:tertium_ingot_block"
+      }
+    },
+    {
+      "id": "imperium",
+      "name": "Molten Imperium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#0098ff",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:imperium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:imperium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:imperium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:imperium_ingot",
+        "nugget": "mysticalagriculture:imperium_nugget",
+        "block": "mysticalagriculture:imperium_ingot_block"
+      }
+    },
+    {
+      "id": "supremium",
+      "name": "Molten Supremium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1750,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#ff0000",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:supremium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:supremium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:supremium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:supremium_ingot",
+        "nugget": "mysticalagriculture:supremium_nugget",
+        "block": "mysticalagriculture:supremium_ingot_block"
+      }
+    },
+    {
+      "id": "awakened_supremium",
+      "name": "Molten Awakened Supremium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 3500,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#ff9400",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:awakened_supremium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:awakened_supremium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:awakened_supremium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:awakened_supremium_ingot",
+        "nugget": "mysticalagriculture:awakened_supremium_nugget",
+        "block": "mysticalagriculture:awakened_supremium_ingot_block"
+      }
+    },
+    {
+      "id": "soulium",
+      "name": "Molten Soulium",
+      "group": "essence",
+      "mod": "mysticalagriculture",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#bd7351",
+      "melt": {
+        "ingot": [
+          "mysticalagriculture:soulium_ingot"
+        ],
+        "nugget": [
+          "mysticalagriculture:soulium_nugget"
+        ],
+        "block": [
+          "mysticalagriculture:soulium_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "mysticalagriculture:soulium_ingot",
+        "nugget": "mysticalagriculture:soulium_nugget",
+        "block": "mysticalagriculture:soulium_ingot_block"
+      }
+    },
+    {
+      "id": "crystal",
+      "name": "Molten Crystal",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 1600,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#c1c4ff",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:crystal_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:crystal_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:crystal_ingot",
+        "block": "appliedbotanicalmachinery:crystal_ingot_block"
+      }
+    },
+    {
+      "id": "malachite",
+      "name": "Molten Malachite",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#9dff52",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:malachite_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:malachite_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:malachite_ingot",
+        "block": "appliedbotanicalmachinery:malachite_ingot_block"
+      }
+    },
+    {
+      "id": "saffron",
+      "name": "Molten Saffron",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 3000,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#ffd32d",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:saffron_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:saffron_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:saffron_ingot",
+        "block": "appliedbotanicalmachinery:saffron_ingot_block"
+      }
+    },
+    {
+      "id": "botanical_shadow",
+      "name": "Molten Botanical Shadow",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 3100,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#e088ff",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:shadow_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:shadow_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:shadow_ingot",
+        "block": "appliedbotanicalmachinery:shadow_ingot_block"
+      }
+    },
+    {
+      "id": "crimson",
+      "name": "Molten Crimson",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 3200,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#ffa9c3",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:crimson_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:crimson_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:crimson_ingot",
+        "block": "appliedbotanicalmachinery:crimson_ingot_block"
+      }
+    },
+    {
+      "id": "aureate",
+      "name": "Molten Aureate",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 3300,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#fcffaf",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:aureate_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:aureate_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:aureate_ingot",
+        "block": "appliedbotanicalmachinery:aureate_ingot_block"
+      }
+    },
+    {
+      "id": "mazarine",
+      "name": "Molten Mazarine",
+      "group": "essence",
+      "mod": "appliedbotanicalmachinery",
+      "temperature": 3500,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#4c60ff",
+      "melt": {
+        "ingot": [
+          "appliedbotanicalmachinery:mazarine_ingot"
+        ],
+        "block": [
+          "appliedbotanicalmachinery:mazarine_ingot_block"
+        ]
+      },
+      "cast": {
+        "ingot": "appliedbotanicalmachinery:mazarine_ingot",
+        "block": "appliedbotanicalmachinery:mazarine_ingot_block"
+      }
+    },
+    {
+      "id": "ancient_metal",
+      "name": "Molten Ancient Metal",
+      "group": "boss",
+      "mod": "cataclysm",
+      "temperature": 1600,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#ffd172",
+      "melt": {
+        "ingot": [
+          "cataclysm:ancient_metal_ingot"
+        ],
+        "nugget": [
+          "cataclysm:ancient_metal_nugget"
+        ],
+        "block": [
+          "cataclysm:ancient_metal_block"
+        ]
+      },
+      "cast": {
+        "ingot": "cataclysm:ancient_metal_ingot",
+        "nugget": "cataclysm:ancient_metal_nugget",
+        "block": "cataclysm:ancient_metal_block"
+      }
+    },
+    {
+      "id": "black_steel",
+      "name": "Molten Black Steel",
+      "group": "boss",
+      "mod": "cataclysm",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#4b5674",
+      "melt": {
+        "ingot": [
+          "cataclysm:black_steel_ingot"
+        ],
+        "nugget": [
+          "cataclysm:black_steel_nugget"
+        ],
+        "block": [
+          "cataclysm:black_steel_block"
+        ]
+      },
+      "cast": {
+        "ingot": "cataclysm:black_steel_ingot",
+        "nugget": "cataclysm:black_steel_nugget",
+        "block": "cataclysm:black_steel_block"
+      }
+    },
+    {
+      "id": "cursium",
+      "name": "Molten Cursium",
+      "group": "boss",
+      "mod": "cataclysm",
+      "temperature": 3200,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#4fffda",
+      "melt": {
+        "ingot": [
+          "cataclysm:cursium_ingot"
+        ],
+        "block": [
+          "cataclysm:cursium_block"
+        ]
+      },
+      "cast": {
+        "ingot": "cataclysm:cursium_ingot",
+        "block": "cataclysm:cursium_block"
+      }
+    },
+    {
+      "id": "enderite",
+      "name": "Molten Enderite",
+      "group": "boss",
+      "mod": "cataclysm",
+      "temperature": 3300,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#90419e",
+      "melt": {
+        "ingot": [
+          "cataclysm:enderite_ingot"
+        ]
+      },
+      "cast": {
+        "ingot": "cataclysm:enderite_ingot"
+      }
+    },
+    {
+      "id": "ignitium",
+      "name": "Molten Ignitium",
+      "group": "boss",
+      "mod": "cataclysm",
+      "temperature": 3500,
+      "heat": "superheated",
+      "light": 15,
+      "tint": "#ffb029",
+      "melt": {
+        "ingot": [
+          "cataclysm:ignitium_ingot"
+        ],
+        "block": [
+          "cataclysm:ignitium_block"
+        ]
+      },
+      "cast": {
+        "ingot": "cataclysm:ignitium_ingot",
+        "block": "cataclysm:ignitium_block"
+      }
+    },
+    {
+      "id": "witherite",
+      "name": "Molten Witherite",
+      "group": "boss",
+      "mod": "cataclysm",
+      "temperature": 3000,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#cd8792",
+      "melt": {
+        "ingot": [
+          "cataclysm:witherite_ingot"
+        ],
+        "block": [
+          "cataclysm:witherite_block"
+        ]
+      },
+      "cast": {
+        "ingot": "cataclysm:witherite_ingot",
+        "block": "cataclysm:witherite_block"
+      }
+    },
+    {
+      "id": "ironwood",
+      "name": "Molten Ironwood",
+      "group": "boss",
+      "mod": "twilightforest",
+      "temperature": 1300,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#c6b074",
+      "melt": {
+        "ingot": [
+          "twilightforest:ironwood_ingot"
+        ],
+        "block": [
+          "twilightforest:ironwood_block"
+        ]
+      },
+      "cast": {
+        "ingot": "twilightforest:ironwood_ingot",
+        "block": "twilightforest:ironwood_block"
+      }
+    },
+    {
+      "id": "knightmetal",
+      "name": "Molten Knightmetal",
+      "group": "boss",
+      "mod": "twilightforest",
+      "temperature": 1600,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#deffb6",
+      "melt": {
+        "ingot": [
+          "twilightforest:knightmetal_ingot"
+        ],
+        "block": [
+          "twilightforest:knightmetal_block"
+        ]
+      },
+      "cast": {
+        "ingot": "twilightforest:knightmetal_ingot",
+        "block": "twilightforest:knightmetal_block"
+      }
+    },
+    {
+      "id": "steeleaf",
+      "name": "Molten Steeleaf",
+      "group": "boss",
+      "mod": "twilightforest",
+      "temperature": 1000,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#67cd3e",
+      "melt": {
+        "ingot": [
+          "twilightforest:steeleaf_ingot"
+        ],
+        "block": [
+          "twilightforest:steeleaf_block"
+        ]
+      },
+      "cast": {
+        "ingot": "twilightforest:steeleaf_ingot",
+        "block": "twilightforest:steeleaf_block"
+      }
+    },
+    {
+      "id": "fiery_metal",
+      "name": "Molten Fiery Metal",
+      "group": "boss",
+      "mod": "twilightforest",
+      "temperature": 3000,
+      "heat": "superheated",
+      "light": 15,
+      "tint": "#ffb757",
+      "melt": {
+        "ingot": [
+          "twilightforest:fiery_ingot"
+        ],
+        "block": [
+          "twilightforest:fiery_block"
+        ]
+      },
+      "cast": {
+        "ingot": "twilightforest:fiery_ingot",
+        "block": "twilightforest:fiery_block"
+      }
+    }
+  ]
+}

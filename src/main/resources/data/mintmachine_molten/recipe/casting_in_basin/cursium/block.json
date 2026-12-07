@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "cataclysm:cursium_block"
+    }
+  ],
+  "type": "createmetallurgy:casting_in_basin",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 810,
+      "fluid": "mintmachine_molten:molten_cursium"
+    }
+  ],
+  "processing_time": 480,
+  "result": {
+    "item": {
+      "count": 1,
+      "id": "cataclysm:cursium_block"
+    }
+  }
+}

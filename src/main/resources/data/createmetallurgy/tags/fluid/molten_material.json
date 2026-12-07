@@ -1,0 +1,365 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mintmachine_molten:flowing_molten_cast_iron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_cast_iron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_industrial_iron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_industrial_iron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_titanium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_titanium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_martian_steel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_martian_steel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_platinum",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_platinum",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_shadow_steel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_shadow_steel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_refined_radiance",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_refined_radiance",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_chorium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_chorium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_magnetic_alloy",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_magnetic_alloy",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_klaxium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_klaxium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_manasteel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_manasteel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_elementium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_elementium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_terrasteel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_terrasteel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_gaia_spirit",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_gaia_spirit",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_starmetal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_starmetal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_deorum",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_deorum",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_obsidiansteel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_obsidiansteel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_thaumium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_thaumium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_void_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_void_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_starshard",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_starshard",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_prosperity",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_prosperity",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_inferium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_inferium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_prudentium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_prudentium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_tertium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_tertium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_imperium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_imperium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_supremium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_supremium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_awakened_supremium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_awakened_supremium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_soulium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_soulium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_crystal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_crystal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_malachite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_malachite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_saffron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_saffron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_botanical_shadow",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_botanical_shadow",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_crimson",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_crimson",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_aureate",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_aureate",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_mazarine",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_mazarine",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_ancient_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_ancient_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_black_steel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_black_steel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_cursium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_cursium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_enderite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_enderite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_ignitium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_ignitium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_witherite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_witherite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_ironwood",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_ironwood",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_knightmetal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_knightmetal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_steeleaf",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_steeleaf",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_fiery_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_fiery_metal",
+      "required": false
+    }
+  ]
+}

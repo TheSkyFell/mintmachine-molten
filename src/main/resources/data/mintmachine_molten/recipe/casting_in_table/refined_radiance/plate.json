@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "createcasing:refined_radiance_sheet"
+    }
+  ],
+  "type": "createmetallurgy:casting_in_table",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 90,
+      "fluid": "mintmachine_molten:molten_refined_radiance"
+    },
+    {
+      "item": "createmetallurgy:graphite_plate_mold"
+    }
+  ],
+  "processing_time": 60,
+  "result": {
+    "item": {
+      "count": 1,
+      "id": "createcasing:refined_radiance_sheet"
+    }
+  }
+}

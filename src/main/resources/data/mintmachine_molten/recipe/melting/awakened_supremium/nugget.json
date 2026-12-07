@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "mysticalagriculture:awakened_supremium_nugget"
+    }
+  ],
+  "type": "createmetallurgy:melting",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:awakened_supremium_nugget"
+    }
+  ],
+  "processing_time": 4,
+  "results": [
+    {
+      "amount": 10,
+      "id": "mintmachine_molten:molten_awakened_supremium"
+    }
+  ]
+}
