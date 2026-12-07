@@ -13,8 +13,9 @@ Metallurgy melting, bulk melting and casting recipes.
   flowing metal becomes cobblestone.
 - **Recipes only load with their mod.** Every recipe needs Metallurgy and the item it melts or makes, so the mod works
   in any pack that has Metallurgy; metals whose mods are missing just have a fluid and a bucket.
-- One grey molten texture (Metallurgy's molten steel, turned grey) is tinted per metal, in the world, in tanks and on
-  the bucket.
+- One grey molten texture (Metallurgy's molten steel, turned grey) is tinted per metal, in the world and in tanks.
+- The buckets use Metallurgy's bucket picture, with the metal brimming over the rim and dripping down the side, in the
+  same colour as the fluid.
 
 ## Recipes
 
@@ -96,11 +97,11 @@ TFMG's laminated magnetic alloy block isn't a storage block). Thorium is left ou
 
 `src/main/resources/molten_metals.json` is the one list. After editing it, run `python3 tools/generate.py` to rewrite
 the lang file, models, recipes and the Metallurgy tag; `./gradlew build` runs tests that check they match.
-`tools/make_texture.py` rebuilds the grey texture from a Metallurgy jar.
+`tools/make_texture.py` rebuilds the grey fluid and bucket textures from a Metallurgy jar.
 
 ## Licence
 
-MIT. The fluid texture is made from Create: Metallurgy's molten steel texture (MIT, LucReeper74).
+MIT. The fluid and bucket textures are made from Create: Metallurgy's molten steel textures (MIT, LucReeper74).
 
 `tools/pack/scan_pack.py` scans a modpack instance (mod jars and `kubejs/`) for these metals' items, tags and recipes,
 and `tools/pack/check_ratios.py` then flags any recipe in the pack that turns a metal's forms into more of that metal

@@ -7,6 +7,8 @@ import com.google.gson.JsonParser;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
+import javax.imageio.ImageIO;
+import java.awt.image.BufferedImage;
 import java.io.IOException;
 import java.io.Reader;
 import java.nio.file.Files;
@@ -100,14 +102,35 @@ class MetalDataTest {
             assertEquals(m.name() + " Bucket", lang.get("item." + MOD + "." + m.bucketName()).getAsString());
             assertTrue(Files.exists(RES.resolve("assets/" + MOD + "/blockstates/" + m.fluidName() + ".json")), m.id());
             JsonObject bucket = json(RES.resolve("assets/" + MOD + "/models/item/" + m.bucketName() + ".json"));
-            assertEquals("neoforge:fluid_container", bucket.get("loader").getAsString());
-            assertEquals(MOD + ":" + m.fluidName(), bucket.get("fluid").getAsString());
+            assertEquals("minecraft:item/generated", bucket.get("parent").getAsString());
+            JsonObject layers = bucket.getAsJsonObject("textures");
+            assertEquals(MOD + ":item/molten_bucket", layers.get("layer0").getAsString());
+            assertEquals(MOD + ":item/molten_bucket_fluid", layers.get("layer1").getAsString());
         }
         assertNotNull(lang.get("itemGroup." + MOD));
         for (String t : List.of("molten_still", "molten_flow")) {
             assertTrue(Files.exists(RES.resolve("assets/" + MOD + "/textures/block/" + t + ".png")), t);
             assertTrue(Files.exists(RES.resolve("assets/" + MOD + "/textures/block/" + t + ".png.mcmeta")), t);
         }
+        // The bucket and the metal fit together: same size, and no pixel drawn by both
+        BufferedImage bucket = ImageIO.read(RES.resolve("assets/" + MOD + "/textures/item/molten_bucket.png").toFile());
+        BufferedImage metal = ImageIO.read(RES.resolve("assets/" + MOD + "/textures/item/molten_bucket_fluid.png").toFile());
+        assertEquals(16, bucket.getWidth());
+        assertEquals(16, bucket.getHeight());
+        assertEquals(bucket.getWidth(), metal.getWidth());
+        assertEquals(bucket.getHeight(), metal.getHeight());
+        int metalPixels = 0;
+        for (int y = 0; y < bucket.getHeight(); y++) {
+            for (int x = 0; x < bucket.getWidth(); x++) {
+                boolean b = (bucket.getRGB(x, y) >>> 24) != 0;
+                boolean f = (metal.getRGB(x, y) >>> 24) != 0;
+                assertFalse(b && f, "pixel " + x + "," + y + " is in both bucket textures");
+                if (f) {
+                    metalPixels++;
+                }
+            }
+        }
+        assertTrue(metalPixels > 0, "molten_bucket_fluid.png is empty");
     }
 
     @Test

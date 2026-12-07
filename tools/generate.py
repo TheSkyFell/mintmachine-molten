@@ -72,8 +72,10 @@ def main():
         lang['block.%s.%s' % (MOD, fluid)] = m['name']
         lang['item.%s.%s_bucket' % (MOD, fluid)] = m['name'] + ' Bucket'
         write('assets/%s/blockstates/%s.json' % (MOD, fluid), {'variants': {'': {'model': '%s:block/molten_metal' % MOD}}})
+        # Metallurgy's bucket picture; layer1 (the metal) takes the metal's tint, see MoltenClient
         write('assets/%s/models/item/%s_bucket.json' % (MOD, fluid),
-              {'parent': 'neoforge:item/bucket', 'loader': 'neoforge:fluid_container', 'fluid': full})
+              {'parent': 'minecraft:item/generated',
+               'textures': {'layer0': '%s:item/molten_bucket' % MOD, 'layer1': '%s:item/molten_bucket_fluid' % MOD}})
         tag += [{'id': '%s:flowing_%s' % (MOD, fluid), 'required': False}, {'id': full, 'required': False}]
 
         heat = m['heat']

@@ -7,12 +7,10 @@ import net.minecraft.client.Camera;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.FogRenderer;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
 import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
-import net.neoforged.neoforge.client.model.DynamicFluidContainerModel;
 import com.mojang.blaze3d.shaders.FogShape;
 import org.joml.Vector3f;
 
@@ -37,9 +35,11 @@ public final class MoltenClient {
     }
 
     private static void registerItemColours(RegisterColorHandlersEvent.Item event) {
-        // Tints the fluid layer of the neoforge:fluid_container bucket models with the fluid's colour
-        Item[] buckets = MoltenMetals.entries().stream().map(e -> e.bucket().get()).toArray(Item[]::new);
-        event.register(new DynamicFluidContainerModel.Colors(), buckets);
+        // Bucket models are Metallurgy's bucket picture: layer0 the bucket, layer1 the metal, tinted like the fluid
+        for (MoltenMetals.Entry e : MoltenMetals.entries()) {
+            int tint = e.metal().argb();
+            event.register((stack, layer) -> layer == 1 ? tint : 0xFFFFFFFF, e.bucket().get());
+        }
     }
 
     private record Extensions(Metal metal) implements IClientFluidTypeExtensions {
