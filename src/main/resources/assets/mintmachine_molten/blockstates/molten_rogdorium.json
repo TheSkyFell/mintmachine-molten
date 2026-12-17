@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mintmachine_molten:block/molten_metal"
+    }
+  }
+}

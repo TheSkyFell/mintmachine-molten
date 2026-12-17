@@ -33,7 +33,8 @@ Numbers follow Metallurgy 1.0.3's own iron and tungsten recipes:
 
 Heat: metals at 3000 °C or more need a superheated foundry; the rest heated. Bulk melting needs heat
 `temperature / 200`, as Metallurgy works out its own (iron 1538 °C → 7, tungsten 3422 °C → 17). Game metals have a
-made-up temperature that puts them in a tier.
+made-up temperature that puts them in a tier. Heated metals stay below 1800 °C so their bulk melting heat stays at 8 or
+less; zirconium (really 1855 °C) is listed at 1750 °C for that reason.
 
 ## Metals
 
@@ -50,12 +51,13 @@ made-up temperature that puts them in a tier.
 | Chorium | Create Encased | heated | ingot, plate |
 | Magnetic Alloy | TFMG | heated | ingot, plate |
 | Klaxium | Let It Walk | heated | ingot, nugget, plate |
+| Zirconium | Split the Atom | heated | ingot, raw, raw block |
 | **Magic** | | | |
 | Manasteel | Botania | heated | ingot, nugget, block |
 | Elementium | Botania | heated | ingot, nugget, block |
 | Terrasteel | Botania | heated | ingot, nugget, block |
 | Gaia Spirit | Botania | superheated | ingot |
-| Starmetal | Astral Sorcery | heated | ingot, nugget, raw, raw block, crushed |
+| Starmetal | Astral Sorcery | heated | ingot, nugget, raw, raw block, crushed, block (the Create: Mint & Machine pack's `kubejs:starmetal_block`) |
 | Deorum | Forbidden Arcanus | heated | ingot, nugget, block |
 | Obsidiansteel | Forbidden Arcanus | heated | ingot, block |
 | Thaumium | Thaumaturge | heated | ingot, nugget, plate, block |
@@ -88,6 +90,13 @@ made-up temperature that puts them in a tier.
 | Knightmetal | Twilight Forest | heated | ingot, block |
 | Steeleaf | Twilight Forest | heated | ingot, block |
 | Fiery Metal | Twilight Forest | superheated | ingot, block |
+| Wrought Iron | Twilight Forest | heated | ingot (wrought iron bar) |
+| Cloggrum | The Undergarden | heated | ingot, nugget, block, raw, raw block, crushed (Create x The Undergarden) |
+| Froststeel | The Undergarden | heated | ingot, nugget, block, raw, raw block, crushed (Create x The Undergarden) |
+| Rogdorium | The Undergarden | heated | ingot (rogdorium), nugget, block |
+| Forgotten Metal | The Undergarden | superheated | ingot, nugget, block |
+| Stratus | Deep Aether | superheated | ingot, block |
+| Noctite | Create: Riftborne | superheated | ingot, nugget (not raw noctite: its ingot is made by deploying a sturdy sheet onto an unstable noctite ingot, which melting would skip) |
 
 Only forms whose crafting ratio is exactly 9 nuggets = 1 ingot = 1 plate, and 1 block = 9 ingots, melt, so melting
 and casting can't duplicate anything. That's why a few are left out (Cataclysm's Block of Enderite has no ingot recipe;

@@ -11,7 +11,7 @@ displayURL="https://github.com/TheSkyFell/mintmachine-molten"
 authors="${mod_authors}"
 credits="Made for the Create: Mint & Machine modpack. The fluid and bucket textures are Create: Metallurgy's molten steel (MIT, LucReeper74), turned grey."
 description='''
-Molten versions of the metals Create: Metallurgy has no fluid for (from Create, TFMG, Northstar, Botania, Astral Sorcery, Forbidden Arcanus, Thaumaturge, Mystical Agriculture, Applied Botanical Machinery, Cataclysm, Twilight Forest and others), with buckets and Metallurgy melting, bulk melting and casting recipes. Each fluid only casts back into its own metal. Like Metallurgy's own molten metals, they burn what falls in and can set nearby blocks alight. Recipes for a metal only load when its mod is installed.
+Molten versions of the metals Create: Metallurgy has no fluid for (from Create, TFMG, Northstar, Botania, Astral Sorcery, Forbidden Arcanus, Thaumaturge, Mystical Agriculture, Applied Botanical Machinery, Cataclysm, Twilight Forest, The Undergarden, Deep Aether, Split the Atom, Create: Riftborne and others), with buckets and Metallurgy melting, bulk melting and casting recipes. Each fluid only casts back into its own metal. Like Metallurgy's own molten metals, they burn what falls in and can set nearby blocks alight. Recipes for a metal only load when its mod is installed.
 '''
 
 [[dependencies.${mod_id}]]

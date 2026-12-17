@@ -276,6 +276,30 @@
       }
     },
     {
+      "id": "zirconium",
+      "name": "Molten Zirconium",
+      "group": "tech",
+      "mod": "sta",
+      "temperature": 1750,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#c9cbd1",
+      "melt": {
+        "ingot": [
+          "sta:zirconium_ingot"
+        ],
+        "raw": [
+          "sta:raw_zirconium"
+        ],
+        "raw_block": [
+          "sta:raw_zirconium_block"
+        ]
+      },
+      "cast": {
+        "ingot": "sta:zirconium_ingot"
+      }
+    },
+    {
       "id": "manasteel",
       "name": "Molten Manasteel",
       "group": "magic",
@@ -395,11 +419,15 @@
         ],
         "crushed": [
           "create_astral:crushed_raw_starmetal"
+        ],
+        "block": [
+          "kubejs:starmetal_block"
         ]
       },
       "cast": {
         "ingot": "astralsorcery:starmetal_ingot",
-        "nugget": "create_astral:starmetal_nugget"
+        "nugget": "create_astral:starmetal_nugget",
+        "block": "kubejs:starmetal_block"
       }
     },
     {
@@ -1112,6 +1140,190 @@
       "cast": {
         "ingot": "twilightforest:fiery_ingot",
         "block": "twilightforest:fiery_block"
+      }
+    },
+    {
+      "id": "cloggrum",
+      "name": "Molten Cloggrum",
+      "group": "boss",
+      "mod": "undergarden",
+      "temperature": 1300,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#978168",
+      "melt": {
+        "ingot": [
+          "undergarden:cloggrum_ingot"
+        ],
+        "nugget": [
+          "undergarden:cloggrum_nugget"
+        ],
+        "block": [
+          "undergarden:cloggrum_block"
+        ],
+        "raw": [
+          "undergarden:raw_cloggrum"
+        ],
+        "raw_block": [
+          "undergarden:raw_cloggrum_block"
+        ],
+        "crushed": [
+          "create_x_undergarden:crushed_raw_cloggrum"
+        ]
+      },
+      "cast": {
+        "ingot": "undergarden:cloggrum_ingot",
+        "nugget": "undergarden:cloggrum_nugget",
+        "block": "undergarden:cloggrum_block"
+      }
+    },
+    {
+      "id": "froststeel",
+      "name": "Molten Froststeel",
+      "group": "boss",
+      "mod": "undergarden",
+      "temperature": 1400,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#9dc0e1",
+      "melt": {
+        "ingot": [
+          "undergarden:froststeel_ingot"
+        ],
+        "nugget": [
+          "undergarden:froststeel_nugget"
+        ],
+        "block": [
+          "undergarden:froststeel_block"
+        ],
+        "raw": [
+          "undergarden:raw_froststeel"
+        ],
+        "raw_block": [
+          "undergarden:raw_froststeel_block"
+        ],
+        "crushed": [
+          "create_x_undergarden:crushed_raw_froststeel"
+        ]
+      },
+      "cast": {
+        "ingot": "undergarden:froststeel_ingot",
+        "nugget": "undergarden:froststeel_nugget",
+        "block": "undergarden:froststeel_block"
+      }
+    },
+    {
+      "id": "rogdorium",
+      "name": "Molten Rogdorium",
+      "group": "boss",
+      "mod": "undergarden",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#7ea5b1",
+      "melt": {
+        "ingot": [
+          "undergarden:rogdorium"
+        ],
+        "nugget": [
+          "undergarden:rogdorium_nugget"
+        ],
+        "block": [
+          "undergarden:rogdorium_block"
+        ]
+      },
+      "cast": {
+        "ingot": "undergarden:rogdorium",
+        "nugget": "undergarden:rogdorium_nugget",
+        "block": "undergarden:rogdorium_block"
+      }
+    },
+    {
+      "id": "forgotten_metal",
+      "name": "Molten Forgotten Metal",
+      "group": "boss",
+      "mod": "undergarden",
+      "temperature": 3100,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#4ed49e",
+      "melt": {
+        "ingot": [
+          "undergarden:forgotten_ingot"
+        ],
+        "nugget": [
+          "undergarden:forgotten_nugget"
+        ],
+        "block": [
+          "undergarden:forgotten_block"
+        ]
+      },
+      "cast": {
+        "ingot": "undergarden:forgotten_ingot",
+        "nugget": "undergarden:forgotten_nugget",
+        "block": "undergarden:forgotten_block"
+      }
+    },
+    {
+      "id": "stratus",
+      "name": "Molten Stratus",
+      "group": "boss",
+      "mod": "deep_aether",
+      "temperature": 3200,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#ebbedc",
+      "melt": {
+        "ingot": [
+          "deep_aether:stratus_ingot"
+        ],
+        "block": [
+          "deep_aether:stratus_block"
+        ]
+      },
+      "cast": {
+        "ingot": "deep_aether:stratus_ingot",
+        "block": "deep_aether:stratus_block"
+      }
+    },
+    {
+      "id": "noctite",
+      "name": "Molten Noctite",
+      "group": "boss",
+      "mod": "create_riftborne",
+      "temperature": 3300,
+      "heat": "superheated",
+      "light": 10,
+      "tint": "#5a4a9c",
+      "melt": {
+        "ingot": [
+          "create_riftborne:noctite_ingot"
+        ],
+        "nugget": [
+          "create_riftborne:noctite_nugget"
+        ]
+      },
+      "cast": {
+        "ingot": "create_riftborne:noctite_ingot",
+        "nugget": "create_riftborne:noctite_nugget"
+      }
+    },
+    {
+      "id": "wrought_iron",
+      "name": "Molten Wrought Iron",
+      "group": "boss",
+      "mod": "twilightforest",
+      "temperature": 1538,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#5e5e66",
+      "melt": {
+        "ingot": [
+          "twilightforest:wrought_iron_bar"
+        ]
+      },
+      "cast": {
+        "ingot": "twilightforest:wrought_iron_bar"
       }
     }
   ]

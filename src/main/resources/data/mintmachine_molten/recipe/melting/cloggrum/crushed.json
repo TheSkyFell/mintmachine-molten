@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createmetallurgy"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "create_x_undergarden:crushed_raw_cloggrum"
+    }
+  ],
+  "type": "createmetallurgy:melting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "create_x_undergarden:crushed_raw_cloggrum"
+    }
+  ],
+  "processing_time": 48,
+  "results": [
+    {
+      "amount": 90,
+      "id": "mintmachine_molten:molten_cloggrum"
+    },
+    {
+      "amount": 45,
+      "id": "createmetallurgy:molten_slag"
+    }
+  ]
+}

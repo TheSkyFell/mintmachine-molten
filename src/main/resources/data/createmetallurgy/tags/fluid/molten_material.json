@@ -82,6 +82,14 @@
       "required": false
     },
     {
+      "id": "mintmachine_molten:flowing_molten_zirconium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_zirconium",
+      "required": false
+    },
+    {
       "id": "mintmachine_molten:flowing_molten_manasteel",
       "required": false
     },
@@ -359,6 +367,62 @@
     },
     {
       "id": "mintmachine_molten:molten_fiery_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_cloggrum",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_cloggrum",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_froststeel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_froststeel",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_rogdorium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_rogdorium",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_forgotten_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_forgotten_metal",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_stratus",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_stratus",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_noctite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_noctite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_wrought_iron",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_wrought_iron",
       "required": false
     }
   ]
