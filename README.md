@@ -62,6 +62,7 @@ less; zirconium (really 1855 °C) is listed at 1750 °C for that reason.
 | Obsidiansteel | Forbidden Arcanus | heated | ingot, block |
 | Thaumium | Thaumaturge | heated | ingot, nugget, plate, block |
 | Void Metal | Thaumaturge | superheated | ingot, nugget, plate, block |
+| Koboldite | Just Another Witchery Remake | heated | ingot, nugget (not Koboldite Dust: hobgoblins trade nine dust and a gold ingot for one nugget, which melting would skip) |
 | Starshard | Stardew Accessories | heated | ingot |
 | **Essence ingots** | | | |
 | Prosperity | Mystical Agriculture | heated | ingot, nugget, block |

@@ -170,6 +170,14 @@
       "required": false
     },
     {
+      "id": "mintmachine_molten:flowing_molten_koboldite",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_koboldite",
+      "required": false
+    },
+    {
       "id": "mintmachine_molten:flowing_molten_prosperity",
       "required": false
     },

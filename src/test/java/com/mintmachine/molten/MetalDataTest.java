@@ -55,7 +55,7 @@ class MetalDataTest {
 
     @Test
     void listParsesWithSensibleNumbers() {
-        assertEquals(53, metals.size());
+        assertEquals(54, metals.size());
         for (Metal m : metals) {
             assertTrue(m.name().startsWith("Molten "), m.id());
             // Metallurgy melts below about 3000 C heated and above it superheated; keep bulk heat reachable

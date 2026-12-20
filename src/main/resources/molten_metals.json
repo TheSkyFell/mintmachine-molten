@@ -557,6 +557,28 @@
       }
     },
     {
+      "id": "koboldite",
+      "name": "Molten Koboldite",
+      "group": "magic",
+      "mod": "witchery",
+      "temperature": 1250,
+      "heat": "heated",
+      "light": 10,
+      "tint": "#82a1bb",
+      "melt": {
+        "ingot": [
+          "witchery:koboldite_ingot"
+        ],
+        "nugget": [
+          "witchery:koboldite_nugget"
+        ]
+      },
+      "cast": {
+        "ingot": "witchery:koboldite_ingot",
+        "nugget": "witchery:koboldite_nugget"
+      }
+    },
+    {
       "id": "prosperity",
       "name": "Molten Prosperity",
       "group": "essence",
