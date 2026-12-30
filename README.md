@@ -99,6 +99,7 @@ less; zirconium (really 1855 °C) is listed at 1750 °C for that reason.
 | Stratus | Deep Aether | superheated | ingot, block |
 | Noctite | Create: Riftborne | superheated | ingot, nugget (not raw noctite: its ingot is made by deploying a sturdy sheet onto an unstable noctite ingot, which melting would skip) |
 | Diamond | Minecraft | heated | gem (diamond), block; for casting tool and armor parts |
+| Tumbaga | Create: Totem Factory | heated | ingot (alloy), nugget, sheet, block |
 
 Only forms whose crafting ratio is exactly 9 nuggets = 1 ingot = 1 plate, and 1 block = 9 ingots, melt, so melting
 and casting can't duplicate anything. That's why a few are left out (Cataclysm's Block of Enderite has no ingot recipe;

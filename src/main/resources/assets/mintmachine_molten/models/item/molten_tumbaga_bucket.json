@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mintmachine_molten:item/molten_bucket",
+    "layer1": "mintmachine_molten:item/molten_bucket_fluid"
+  }
+}

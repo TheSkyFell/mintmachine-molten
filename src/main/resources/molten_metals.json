@@ -1369,6 +1369,36 @@
         "ingot": "minecraft:diamond",
         "block": "minecraft:diamond_block"
       }
+    },
+    {
+      "id": "tumbaga",
+      "name": "Molten Tumbaga",
+      "group": "tech",
+      "mod": "totemfactory",
+      "temperature": 1000,
+      "heat": "heated",
+      "light": 12,
+      "tint": "#e8a552",
+      "melt": {
+        "ingot": [
+          "totemfactory:tumbaga_alloy"
+        ],
+        "nugget": [
+          "totemfactory:tumbaga_nugget"
+        ],
+        "block": [
+          "totemfactory:tumbaga_block"
+        ],
+        "plate": [
+          "totemfactory:tumbaga_sheet"
+        ]
+      },
+      "cast": {
+        "ingot": "totemfactory:tumbaga_alloy",
+        "nugget": "totemfactory:tumbaga_nugget",
+        "block": "totemfactory:tumbaga_block",
+        "plate": "totemfactory:tumbaga_sheet"
+      }
     }
   ]
 }
