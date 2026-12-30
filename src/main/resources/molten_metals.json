@@ -1347,6 +1347,28 @@
       "cast": {
         "ingot": "twilightforest:wrought_iron_bar"
       }
+    },
+    {
+      "id": "diamond",
+      "name": "Molten Diamond",
+      "group": "tech",
+      "mod": "minecraft",
+      "temperature": 1700,
+      "heat": "heated",
+      "light": 12,
+      "tint": "#6ee7e0",
+      "melt": {
+        "ingot": [
+          "minecraft:diamond"
+        ],
+        "block": [
+          "minecraft:diamond_block"
+        ]
+      },
+      "cast": {
+        "ingot": "minecraft:diamond",
+        "block": "minecraft:diamond_block"
+      }
     }
   ]
 }

@@ -432,6 +432,14 @@
     {
       "id": "mintmachine_molten:molten_wrought_iron",
       "required": false
+    },
+    {
+      "id": "mintmachine_molten:flowing_molten_diamond",
+      "required": false
+    },
+    {
+      "id": "mintmachine_molten:molten_diamond",
+      "required": false
     }
   ]
 }
