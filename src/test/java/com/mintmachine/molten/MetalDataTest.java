@@ -32,7 +32,8 @@ class MetalDataTest {
     private static final String MOD = "mintmachine_molten";
     private static final Map<String, Integer> MELT_AMOUNT = Map.of(
             "ingot", 90, "nugget", 10, "plate", 90, "raw", 90, "crushed", 90, "block", 810, "raw_block", 810);
-    private static final Map<String, Integer> CAST_AMOUNT = Map.of("ingot", 90, "nugget", 10, "plate", 90, "block", 810);
+    private static final Map<String, Integer> CAST_AMOUNT =
+            Map.of("ingot", 90, "nugget", 10, "plate", 90, "block", 810);
 
     private static List<Metal> metals;
     private static JsonArray raw;
@@ -114,7 +115,8 @@ class MetalDataTest {
         }
         // The bucket and the metal fit together: same size, and no pixel drawn by both
         BufferedImage bucket = ImageIO.read(RES.resolve("assets/" + MOD + "/textures/item/molten_bucket.png").toFile());
-        BufferedImage metal = ImageIO.read(RES.resolve("assets/" + MOD + "/textures/item/molten_bucket_fluid.png").toFile());
+        BufferedImage metal = ImageIO.read(RES.resolve("assets/" + MOD + "/textures/item/molten_bucket_fluid.png")
+                .toFile());
         assertEquals(16, bucket.getWidth());
         assertEquals(16, bucket.getHeight());
         assertEquals(bucket.getWidth(), metal.getWidth());
@@ -151,7 +153,13 @@ class MetalDataTest {
                     Path p = recipes.resolve((bulk ? "bulk_melting" : "melting") + "/" + id + "/" + name + ".json");
                     expected.add(p);
                     JsonObject r = json(p);
-                    assertEquals(item.getAsString(), r.getAsJsonArray("ingredients").get(0).getAsJsonObject().get("item").getAsString());
+                    assertEquals(
+                            item.getAsString(),
+                            r.getAsJsonArray("ingredients")
+                                    .get(0)
+                                    .getAsJsonObject()
+                                    .get("item")
+                                    .getAsString());
                     JsonObject out = r.getAsJsonArray("results").get(0).getAsJsonObject();
                     assertEquals(fluid, out.get("id").getAsString(), p.toString());
                     assertEquals((int) MELT_AMOUNT.get(form), out.get("amount").getAsInt(), p.toString());
@@ -160,20 +168,29 @@ class MetalDataTest {
                     if (bulk) {
                         assertEquals(metal.temperature() / 200, r.get("minHeatRequirement").getAsInt(), p.toString());
                     } else {
-                        assertEquals(metal.superheated() ? "superheated" : "heated", r.get("heat_requirement").getAsString(), p.toString());
+                        assertEquals(
+                                metal.superheated() ? "superheated" : "heated",
+                                r.get("heat_requirement").getAsString(),
+                                p.toString());
                     }
                     assertConditions(r, item.getAsString());
                 }
             }
             JsonObject cast = m.getAsJsonObject("cast");
             for (String form : cast.keySet()) {
-                Path p = recipes.resolve((form.equals("block") ? "casting_in_basin" : "casting_in_table") + "/" + id + "/" + form + ".json");
+                Path p = recipes.resolve((form.equals("block") ? "casting_in_basin" : "casting_in_table") + "/" + id
+                        + "/" + form + ".json");
                 expected.add(p);
                 JsonObject r = json(p);
                 JsonObject in = r.getAsJsonArray("ingredients").get(0).getAsJsonObject();
                 assertEquals(fluid, in.get("fluid").getAsString(), p.toString());
                 assertEquals((int) CAST_AMOUNT.get(form), in.get("amount").getAsInt(), p.toString());
-                assertEquals(cast.get(form).getAsString(), r.getAsJsonObject("result").getAsJsonObject("item").get("id").getAsString());
+                assertEquals(
+                        cast.get(form).getAsString(),
+                        r.getAsJsonObject("result")
+                                .getAsJsonObject("item")
+                                .get("id")
+                                .getAsString());
                 assertConditions(r, cast.get(form).getAsString());
             }
         }
@@ -203,6 +220,7 @@ class MetalDataTest {
     }
 
     private static Stream<String> stream(JsonArray a) {
-        return a.asList().stream().map(e -> e.isJsonObject() ? e.getAsJsonObject().get("id").getAsString() : e.getAsString());
+        return a.asList().stream()
+                .map(e -> e.isJsonObject() ? e.getAsJsonObject().get("id").getAsString() : e.getAsString());
     }
 }

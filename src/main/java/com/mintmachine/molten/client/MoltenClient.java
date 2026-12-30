@@ -16,8 +16,10 @@ import org.joml.Vector3f;
 
 /** One grey molten texture for every metal, tinted per metal; buckets take the same tint. */
 public final class MoltenClient {
-    static final ResourceLocation STILL = ResourceLocation.fromNamespaceAndPath(MoltenMetals.MOD_ID, "block/molten_still");
-    static final ResourceLocation FLOW = ResourceLocation.fromNamespaceAndPath(MoltenMetals.MOD_ID, "block/molten_flow");
+    static final ResourceLocation STILL =
+            ResourceLocation.fromNamespaceAndPath(MoltenMetals.MOD_ID, "block/molten_still");
+    static final ResourceLocation FLOW =
+            ResourceLocation.fromNamespaceAndPath(MoltenMetals.MOD_ID, "block/molten_flow");
 
     private MoltenClient() {
     }

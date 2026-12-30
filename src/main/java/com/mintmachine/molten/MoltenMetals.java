@@ -1,5 +1,7 @@
 package com.mintmachine.molten;
 
+import com.mintmachine.molten.client.MoltenClient;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.dispenser.BlockSource;
 import net.minecraft.core.dispenser.DefaultDispenseItemBehavior;
@@ -53,11 +55,13 @@ public final class MoltenMetals {
     public static final String MOD_ID = "mintmachine_molten";
     public static final List<Metal> METALS = MetalList.load();
 
-    private static final DeferredRegister<FluidType> FLUID_TYPES = DeferredRegister.create(NeoForgeRegistries.Keys.FLUID_TYPES, MOD_ID);
+    private static final DeferredRegister<FluidType> FLUID_TYPES =
+            DeferredRegister.create(NeoForgeRegistries.Keys.FLUID_TYPES, MOD_ID);
     private static final DeferredRegister<Fluid> FLUIDS = DeferredRegister.create(Registries.FLUID, MOD_ID);
     private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MOD_ID);
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MOD_ID);
-    private static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MOD_ID);
+    private static final DeferredRegister<CreativeModeTab> TABS =
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MOD_ID);
 
     private static final Map<String, Entry> ENTRIES = new LinkedHashMap<>();
 
@@ -89,7 +93,7 @@ public final class MoltenMetals {
         TABS.register(modBus);
         modBus.addListener(MoltenMetals::commonSetup);
         if (FMLEnvironment.dist.isClient()) {
-            com.mintmachine.molten.client.MoltenClient.init(modBus);
+            MoltenClient.init(modBus);
         }
     }
 
@@ -103,17 +107,21 @@ public final class MoltenMetals {
         var type = FLUID_TYPES.register(metal.fluidName(), () -> new MoltenFluidType(metal));
         var source = FLUIDS.register(metal.fluidName(), () -> new MoltenFluid.Source(props[0]));
         var flowing = FLUIDS.register(metal.flowingName(), () -> new MoltenFluid.Flowing(props[0]));
-        var block = BLOCKS.register(metal.fluidName(), () -> new LiquidBlock(source.get(), BlockBehaviour.Properties.of()
-                .mapColor(MapColor.FIRE)
-                .replaceable()
-                .noCollission()
-                .randomTicks()
-                .strength(100.0F)
-                .lightLevel(state -> metal.light())
-                .pushReaction(PushReaction.DESTROY)
-                .noLootTable()
-                .liquid()
-                .sound(SoundType.EMPTY)));
+        var block = BLOCKS.register(
+                metal.fluidName(),
+                () -> new LiquidBlock(
+                        source.get(),
+                        BlockBehaviour.Properties.of()
+                                .mapColor(MapColor.FIRE)
+                                .replaceable()
+                                .noCollission()
+                                .randomTicks()
+                                .strength(100.0F)
+                                .lightLevel(state -> metal.light())
+                                .pushReaction(PushReaction.DESTROY)
+                                .noLootTable()
+                                .liquid()
+                                .sound(SoundType.EMPTY)));
         // Exactly BucketItem, so NeoForge gives it the usual bucket fluid handler
         var bucket = ITEMS.register(metal.bucketName(), () -> new BucketItem(source.get(),
                 new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
@@ -149,8 +157,10 @@ public final class MoltenMetals {
         BlockState cobble = Blocks.COBBLESTONE.defaultBlockState();
         FluidType water = Fluids.WATER.getFluidType();
         for (Entry e : ENTRIES.values()) {
-            FluidInteractionRegistry.addInteraction(e.type().get(),
-                    new FluidInteractionRegistry.InteractionInformation(water, fluid -> fluid.isSource() ? slag : cobble));
+            FluidInteractionRegistry.addInteraction(
+                    e.type().get(),
+                    new FluidInteractionRegistry.InteractionInformation(
+                            water, fluid -> fluid.isSource() ? slag : cobble));
         }
     }
 

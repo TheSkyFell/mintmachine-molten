@@ -67,7 +67,10 @@ public final class MoltenFluid {
                     BlockState s = level.getBlockState(p);
                     if (s.isAir()) {
                         if (hasFlammableNeighbours(level, p)) {
-                            level.setBlockAndUpdate(p, EventHooks.fireFluidPlaceBlockEvent(level, p, pos, Blocks.FIRE.defaultBlockState()));
+                            level.setBlockAndUpdate(
+                                    p,
+                                    EventHooks.fireFluidPlaceBlockEvent(
+                                            level, p, pos, Blocks.FIRE.defaultBlockState()));
                             return;
                         }
                     } else if (s.blocksMotion()) {
@@ -81,7 +84,10 @@ public final class MoltenFluid {
                         return;
                     }
                     if (level.isEmptyBlock(p.above()) && isFlammable(level, p, Direction.UP)) {
-                        level.setBlockAndUpdate(p.above(), EventHooks.fireFluidPlaceBlockEvent(level, p.above(), pos, Blocks.FIRE.defaultBlockState()));
+                        level.setBlockAndUpdate(
+                                p.above(),
+                                EventHooks.fireFluidPlaceBlockEvent(
+                                        level, p.above(), pos, Blocks.FIRE.defaultBlockState()));
                     }
                 }
             }
@@ -103,7 +109,9 @@ public final class MoltenFluid {
 
         @SuppressWarnings("deprecation") // hasChunkAt: the same check vanilla lava makes
         private static boolean isFlammable(LevelReader level, BlockPos pos, Direction face) {
-            if (pos.getY() >= level.getMinBuildHeight() && pos.getY() < level.getMaxBuildHeight() && !level.hasChunkAt(pos)) {
+            if (pos.getY() >= level.getMinBuildHeight()
+                    && pos.getY() < level.getMaxBuildHeight()
+                    && !level.hasChunkAt(pos)) {
                 return false;
             }
             return level.getBlockState(pos).isFlammable(level, pos, face);
